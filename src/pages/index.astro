@@ -1,0 +1,27 @@
+---
+const name = 'Marisol';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Marisol</title>
+	</head>
+	<body>
+		<h1>Hola {name}</h1>
+		<footer>
+
+		</footer>
+		<script>
+			const currentSeconds: number = new Date().getSeconds();
+			const currentHour: number = new Date().getHours();
+			const currentMinutes: number = new Date().getMinutes();
+
+			const footer = document.querySelector('footer') as HTMLElement;
+			footer.innerText = `${currentHour} : ${currentMinutes} : ${currentSeconds}`
+		</script>
+	</body>
+</html>
